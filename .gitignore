@@ -1,0 +1,27 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# WordPress runtime and secrets
+wp-config.php
+wp-content/debug.log
+wp-content/advanced-cache.php
+wp-content/backup-db/
+wp-content/backups/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/uploads/
+
+# Dependency and build folders
+node_modules/
+vendor/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
